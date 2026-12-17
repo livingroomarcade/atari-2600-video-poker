@@ -1,6 +1,7 @@
 # Video Poker for the Atari 2600
 
 by Living Room Arcade
+**v0.1.0. Work in progress:** the game is fully playable, but it has no sound.
 
 Five-card draw video poker for the Atari 2600, played with the joystick. It uses the common jacks or better payout table, without the royal flush jackpot. Start with 25 points, bet 1 to 5 points a hand, and see how many points you can cash out with.
 
