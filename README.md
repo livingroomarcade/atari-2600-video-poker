@@ -6,7 +6,7 @@ by Living Room Arcade
 
 Five-card draw video poker for the Atari 2600, played with the joystick. It uses the common jacks or better payout table, without the royal flush jackpot. Start with 25 points, bet 1 to 5 points a hand, and see how many points you can cash out with.
 
-The game is a 32K ROM with F4 bank switching: `VideoPoker.bin`.
+The game is a 32K ROM with F4 bank switching. Download it from [Releases](https://github.com/livingroomarcade/atari-2600-video-poker/releases/latest).
 
 ## Playing
 
@@ -37,7 +37,6 @@ When you run out of points, the arrow ends the game. The RESET switch starts a n
 
 | Path | What it is |
 |---|---|
-| `VideoPoker.bin` | The ROM. |
 | `src/` | The hand-written assembly: `frame.inc` (the frame and the code shared by all banks), `home.inc` (bank 0: the game, the glyph stream, the bottom of the screen), `top7.inc` (bank 7: the text above the cards and the stats screen), `normal.inc` (the five-card glyph kernel), `fonts.inc` (the digits). |
 | `tools/` | Python 3: `emit.py` (builds the banks and the ROM), `glyphs.py` (the card glyphs), `sched_up.py` and `sched_down.py` (the kernel schedulers), `make_schedule.py` (runs both). |
 | `schedule.json` | The kernels the schedulers wrote. |
