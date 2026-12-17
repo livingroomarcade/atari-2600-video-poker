@@ -1,6 +1,6 @@
 # Video Poker for the Atari 2600
 
-by Living Room Arcade
+by Living Room Arcade (100% coded by Claude)
 
 **v0.1.0. Work in progress:** the game is fully playable, but it has no sound.
 
